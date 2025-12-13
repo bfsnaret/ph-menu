@@ -1,9 +1,9 @@
-import SpatialMenu from "@/components/SpatialMenu";
+import DigitalMenuApp from "@/components/digital-menu/DigitalMenuApp";
 
 export default function Home() {
   return (
     <main>
-      <SpatialMenu />
+      <DigitalMenuApp />
     </main>
   );
 }
