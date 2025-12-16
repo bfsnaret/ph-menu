@@ -1,3 +1,9 @@
+export type Topping = {
+    name: string;
+    price: number;
+    image: string;
+};
+
 export type MenuItemType = {
     id: string;
     name: string;
@@ -8,7 +14,7 @@ export type MenuItemType = {
     isSignature: boolean;
     options?: {
         size?: string[];
-        toppings?: string[];
+        toppings?: Topping[];
         doneness?: string[];
     } | null;
 };
