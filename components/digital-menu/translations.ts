@@ -45,7 +45,16 @@ export const TRANSLATIONS = {
         you: 'คุณ',
         askPairing: 'จับคู่ไวน์/เครื่องดื่ม ✨',
         pairingLabel: 'เครื่องดื่มที่แนะนำ:',
-        pairingLoading: 'เชฟกำลังเลือกเครื่องดื่ม...'
+        pairingLoading: 'เชฟกำลังเลือกเครื่องดื่ม...',
+        editMenu: 'แก้ไขเมนู',
+        manageMenuItemsDescription: 'จัดการรายการอาหาร, ราคา, และท็อปปิ้ง',
+        generateQRCode: 'สร้าง QR Code',
+        generateQRCodeDescription: 'สร้าง QR Code สำหรับแต่ละโต๊ะ',
+        shopSettingsDescription: 'ตั้งค่าทั่วไปของร้าน เช่น ชื่อร้าน โลโก้',
+        tableNumber: 'หมายเลขโต๊ะ',
+        qrCodeForTable: 'QR Code สำหรับโต๊ะ',
+        downloadQr: 'ดาวน์โหลด QR Code',
+        table: 'โต๊ะ'
     },
     en: {
         coverTitle: 'GUSTOSO',
@@ -93,6 +102,15 @@ export const TRANSLATIONS = {
         you: 'You',
         askPairing: 'Pairing Suggestion ✨',
         pairingLabel: 'Best paired with:',
-        pairingLoading: 'Sommelier is selecting...'
+        pairingLoading: 'Sommelier is selecting...',
+        editMenu: 'Edit Menu',
+        manageMenuItemsDescription: 'Manage menu items, prices, and toppings',
+        generateQRCode: 'Generate QR Code',
+        generateQRCodeDescription: 'Generate QR codes for each table',
+        shopSettingsDescription: 'General shop settings like name, logo',
+        tableNumber: 'Table Number',
+        qrCodeForTable: 'QR Code for Table',
+        downloadQr: 'Download QR Code',
+        table: 'Table'
     }
 };

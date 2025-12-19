@@ -1,7 +1,7 @@
 export type Topping = {
     name: string;
     price: number;
-    image: string;
+    image?: string;
 };
 
 export type MenuItemType = {
@@ -25,3 +25,12 @@ export type SettingsType = {
     logo: string;
     background: string;
 };
+
+export interface CartItem extends MenuItemType {
+    cartItemId: string;
+    quantity: number;
+    selectedToppings?: Topping[];
+    selectedSize?: string;
+    selectedDoneness?: string;
+    totalPrice: number;
+}

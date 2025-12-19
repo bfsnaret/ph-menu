@@ -1,4 +1,6 @@
 
+import { MenuItemType, Topping } from "@/components/digital-menu/types";
+
 export type Hotspot = {
     id: string;
     x: number; // Percentage 0-100
@@ -15,49 +17,74 @@ export type MenuItem = {
     hotspots: Hotspot[];
 };
 
-export type ProductDetail = {
-    id: string;
-    name: string;
-    description: string;
-    price: number;
-    image: string; // Specific dish image
-};
-
-export const PRODUCTS: Record<string, ProductDetail> = {
+// Re-using MenuItemType from types.ts but ensuring consistency
+// The PRODUCTS object maps IDs to detailed product info
+export const PRODUCTS: Record<string, MenuItemType> = {
     "p101": {
         id: "p101",
         name: "Bruschetta al Pomodoro",
         description: "Toasted artisan bread topped with fresh basil, vine-ripened tomatoes, and extra virgin olive oil.",
         price: 240,
-        image: ""
+        category: "Starter",
+        image: "",
+        isSignature: false,
+        options: {
+            toppings: [
+                { name: "Extra Cheese", price: 30 },
+                { name: "Garlic Butter", price: 20 }
+            ]
+        }
     },
     "p102": {
         id: "p102",
         name: "Prosciutto e Melone",
         description: "Thinly sliced Parma ham paired with sweet cantaloupe melon.",
         price: 320,
-        image: ""
+        category: "Starter",
+        image: "",
+        isSignature: false,
+        options: null
     },
     "p201": {
-        id: "p301",
+        id: "p201",
         name: "Truffle Carbonara",
         description: "Authentic Roman style with guanciale, pecorino romano, egg yolk, and fresh black truffle shavings.",
         price: 450,
-        image: ""
+        category: "Pasta",
+        image: "",
+        isSignature: true,
+        options: {
+            toppings: [
+                { name: "Extra Truffle", price: 150 },
+                { name: "Extra Egg Yolk", price: 30 }
+            ]
+        }
     },
     "p202": {
-        id: "p302",
+        id: "p202",
         name: "Chianti Red Wine",
         description: "Glass of Chianti Classico, perfect pairing for rich pasta dishes.",
         price: 290,
-        image: ""
+        category: "Drink",
+        image: "",
+        isSignature: false,
+        options: null
     },
     "p301": {
         id: "p301",
         name: "Pizza Margherita",
         description: "San Marzano tomato sauce, fresh mozzarella di bufala, basil.",
         price: 380,
-        image: ""
+        category: "Pizza",
+        image: "",
+        isSignature: true,
+        options: {
+            toppings: [
+                { name: "Extra Cheese", price: 40 },
+                { name: "Parma Ham", price: 60 },
+                { name: "Rocket Salad", price: 30 }
+            ]
+        }
     }
 };
 
